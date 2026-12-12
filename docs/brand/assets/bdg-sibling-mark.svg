@@ -1,0 +1,7 @@
+<svg width="320" height="76" viewBox="0 0 320 76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bluegrass Developers Guild Independent Harmonized Crest">
+  <path d="M14 10 H54 V40 C54 54 34 66 34 66 C34 66 14 54 14 40 Z" fill="#1F2B30" stroke="#84A98C" stroke-width="3"/>
+  <path d="M22 23 H46" stroke="#6EE7B7" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="34" y="44" text-anchor="middle" fill="#6EE7B7" font-size="13" font-weight="700" font-family="JetBrains Mono, ui-monospace, monospace">&lt;BDG&gt;</text>
+  <text x="72" y="34" fill="#EEF2EC" font-size="17" font-weight="800" font-family="Montserrat, system-ui, sans-serif" letter-spacing="0.5">BLUEGRASS DEVS</text>
+  <text x="72" y="54" fill="#84A98C" font-size="12" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">INDEPENDENT SIBLING · NO MERGE</text>
+</svg>
